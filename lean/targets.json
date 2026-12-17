@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011408-C6EA-ChungGrahamBipartiteRamseyLeadingConstant",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5b852b1398e46dc9aa146e514ed24ded4a66055eb481c9737ef4526967075220",
+      "source": {
+        "revision": "db0ed21dee304e1916295627c36e6769b38b1769",
+        "path": "README.md",
+        "sha256": "21cc8bc482766dc33a56dcb29d4383e92ccfb3b3b5974a20f3a27246b5990ef9",
+        "authors": [
+          "Fan R. K. Chung",
+          "Ronald L. Graham"
+        ],
+        "locator": "Chung–Graham (1975), printed p. 169, PDF p. 6, Concluding Remarks, equation (11) and its preceding sentence.",
+        "prior_credit": "Chung and Graham proposed equation (11) in 1975. Theorem 3 of Alon, Rónyai and Szabó (1999) gives the leading coefficient one at three vertices per part, where equation (11) predicts two. This refutes the universal conjecture."
+      },
+      "reading": {
+        "en": {
+          "statement": "Chung and Graham conjectured that for every fixed pair of integers $2\\le s\\le t$, the complete bipartite graph $K_{s,t}$ satisfies\n$$\\lim_{k\\to\\infty}\\frac{R_k(K_{s,t})}{k^s}=t-1.$$",
+          "title": "The Chung–Graham conjecture on leading constants of multicolor Ramsey numbers for complete bipartite graphs",
+          "value": "The proposition preserves the diagonal cases in the original quantifiers, so the three-by-three result gives a direct counterexample."
+        },
+        "zh": {
+          "statement": "Chung 和 Graham 猜想，对每组固定的整数 $2\\le s\\le t$，完全二部图 $K_{s,t}$ 满足\n$$\\lim_{k\\to\\infty}\\frac{R_k(K_{s,t})}{k^s}=t-1.$$",
+          "title": "Chung–Graham 关于完全二部图多色 Ramsey 数首项系数的猜想",
+          "value": "该命题保留原文量词所含的两侧等大情形，因此三对三情形的渐近式直接给出反例。"
+        }
+      }
+    }
+  }
 }
